@@ -269,7 +269,7 @@ MAKERS.kassa = () => [
 
 // ---------- Station 2: the monthly budget ----------
 function startBudget() {
-  const s = { vecka: 100, extra: 200, sommar: 6000, stream: true, musik: false, mobil: 149, mat: 400, klader: 300, spar: 200 };
+  const s = { vecka: 100, extra: 200, sommar: 6000, stream: true, musik: false, mobil: 150, mat: 400, klader: 300, spar: 200 };
   const box = $('budget-sliders'); box.innerHTML = '<h3>In</h3>';
   slider(box, { label: 'Veckopeng', min: 0, max: 400, step: 10, value: s.vecka, show: (v) => `${v} kr/vecka`, note: '1 år = 52 veckor = 12 månader' }, (v) => { s.vecka = v; draw(); });
   slider(box, { label: 'Extrajobb (barnvakt, gräsklippning)', min: 0, max: 1500, step: 50, value: s.extra, show: (v) => `${v} kr/mån` }, (v) => { s.extra = v; draw(); });
